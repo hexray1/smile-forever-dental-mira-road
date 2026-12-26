@@ -1,0 +1,228 @@
+{
+ "slug": "smile-forever-dental-mira-road",
+ "name": "Smile Forever Dental Clinic",
+ "short_name": "Smile Forever",
+ "brand_mark": "S",
+ "tagline": "Dental Clinic · Naya Nagar, Mira Road East",
+ "city": "Mira Road East",
+ "area": "Naya Nagar",
+ "state": "Maharashtra",
+ "pincode": "401107",
+ "address": "Shop No. 4, Asmita Orchid-01, Hyderi Chowk Road, near N.H. School, Naya Nagar, Mira Road East, Mira Bhayandar, Maharashtra 401107",
+ "landmark": "Asmita Orchid-01, Haidery Chowk, near N.H. School, Naya Nagar.",
+ "phone_display": "099756 44454",
+ "phone_tel": "+919975644454",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 403,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Smile+Forever+Dental+Clinic+Asmita+Orchid+Naya+Nagar+Mira+Road+East+401107",
+ "maps_embed": null,
+ "site_url": "https://smile-forever-dental-mira-road.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "10:00 AM – 2:00 PM, 5:30 – 10:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  }
+ ],
+ "hours_summary": "Mon–Sat 10 AM–2 PM & 5:30–10 PM · Sunday closed",
+ "open_hours": {
+  "1": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    22
+   ]
+  ],
+  "2": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    22
+   ]
+  ],
+  "3": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    22
+   ]
+  ],
+  "4": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    22
+   ]
+  ],
+  "5": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    22
+   ]
+  ],
+  "6": [
+   [
+    10,
+    14
+   ],
+   [
+    17.5,
+    22
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Md. Tarique Farooqui",
+  "role": "Dentist",
+  "qualifications": "BDS",
+  "bio": [
+   "Dr. Md. Tarique Farooqui (BDS) leads Smile Forever Dental Clinic, a multi-speciality dental clinic, implant centre and cosmetic smile designing studio at Naya Nagar, Mira Road East."
+  ],
+  "focus": [
+   "Dental Implants",
+   "Root Canal Treatment",
+   "Cosmetic Smile Designing"
+  ]
+ },
+ "languages": [],
+ "services_listed": [
+  "dental-implants",
+  "root-canal",
+  "crowns-bridges",
+  "cosmetic-smile-design",
+  "kids-dentistry"
+ ],
+ "facilities": [],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#7c3aed",
+  "accent_d": "#6528c9",
+  "accent_soft": "#eee7fd",
+  "ink": "#1c1033",
+  "ink_2": "#2a1a4d",
+  "glow": "rgba(124,58,237,.22)"
+ },
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "real-01.jpg",
+  "doctor": "6627574.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "4269361.jpg",
+   "4269692.jpg",
+   "4928703.jpg",
+   "6627574.jpg",
+   "6812449.jpg",
+   "6812508.jpg",
+   "7800560.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "A smile designed to last in *Naya Nagar*",
+   "implants, root canals, cosmetic care"
+  ],
+  "hero_sub": "Smile Forever Dental Clinic at Haidery Chowk is Mira Road East's multi-speciality implant and smile-designing studio — rated 5.0 from 403 Google reviews under Dr. Md. Tarique Farooqui.",
+  "why_intro": "Why Naya Nagar smiles start at Asmita Orchid.",
+  "why_points": [
+   [
+    "5.0 from 403 Google reviews",
+    "A perfect Google rating, with reviewers calling the clinic spotless, modern and calm."
+   ],
+   [
+    "Implant centre & smile studio",
+    "The board says it plainly: multi-speciality dental clinic, implant centre and cosmetic smile designing studio."
+   ],
+   [
+    "Every step explained",
+    "Patients say Dr. Tarique explains treatment clearly, keeps them comfortable, and pain is never an issue."
+   ],
+   [
+    "Gentle even with toddlers",
+    "A mother of a 3-year-old praises how patiently her daughter was handled and shown the dental tools."
+   ]
+  ],
+  "about_intro": "Smile Forever Dental Clinic is at Shop 4, Asmita Orchid-01, Haidery Chowk, Naya Nagar, Mira Road East.",
+  "about_paras": [
+   "The bright yellow board at Haidery Chowk, near N.H. School, marks Smile Forever — a multi-speciality dental clinic, implant centre and cosmetic smile designing studio led by Dr. Md. Tarique Farooqui (BDS).",
+   "Reviewers mention smooth root canal and bridge work, precise painless treatment, a spotless modern clinic and friendly staff. Morning and evening sessions run Monday to Saturday; call 099756 44454 to book."
+  ],
+  "doctor_intro": "Dr. Md. Tarique Farooqui (BDS) is described by patients as professional, patient and precise — explaining every step so clearly that anxiety vanishes, with a calm, friendly nature that makes patients feel genuinely cared for.",
+  "journey_intro": "How treatment at Smile Forever usually flows, from first consultation to final smile.",
+  "reviews_intro": "Real Google reviews for Smile Forever Dental Clinic — 5.0 stars from 403 reviews.",
+  "location_note": "Shop No. 4, Asmita Orchid-01, Hyderi Chowk Road, near N.H. School, Naya Nagar, Mira Road East 401107. Sunday closed.",
+  "footer_about": "Smile Forever Dental Clinic, Naya Nagar, Mira Road East — implants and smile designing by Dr. Md. Tarique Farooqui, rated 5.0 on Google from 403 reviews.",
+  "cta_title": "Ready for a smile that lasts?",
+  "cta_sub": "Call Smile Forever Dental Clinic on 099756 44454 — Mon–Sat, morning and evening sessions.",
+  "seo_title": "Smile Forever Dental Clinic Naya Nagar Mira Road East — Dr. Tarique Farooqui | 5.0 Rated",
+  "seo_desc": "Smile Forever Dental Clinic, Shop 4 Asmita Orchid-01, Haidery Chowk, Naya Nagar, Mira Road East 401107. Dr. Md. Tarique Farooqui BDS. 5.0 from 403 Google reviews. Call 099756 44454."
+ },
+ "reviews": [
+  {
+   "name": "Akil Khan",
+   "stars": 5,
+   "treatment": "Root Canal & Bridges",
+   "text": "I had an amazing experience at this dental clinic. I went in for a root canal and bridges, and honestly, it was smooth from start to finish. The dentist explained every step clearly, kept me comfortable, and made sure pain was never an issue."
+  },
+  {
+   "name": "Paresh Bhosale",
+   "stars": 5,
+   "treatment": "Dental Treatment",
+   "text": "My visit to Dr Tarique was one of the best dental experiences I've had. The clinic is spotless and modern, and he explained every step so clearly that all my anxiety vanished. His treatment was precise and painless."
+  },
+  {
+   "name": "Samana Vakil",
+   "stars": 5,
+   "treatment": "Kids Dentistry",
+   "text": "We had a wonderful experience with the Doctor while treating my 3 year old daughter. The doctor handled everything so patiently and professionally. He took time to make her comfortable and calmly explained and showed her the dental tools."
+  }
+ ],
+ "faqs": [
+  [
+   "Where is Smile Forever Dental Clinic?",
+   "Shop No. 4, Asmita Orchid-01, Hyderi Chowk Road, near N.H. School, Naya Nagar, Mira Road East 401107 — look for the yellow board at Haidery Chowk."
+  ],
+  [
+   "What are the timings?",
+   "Monday to Saturday, 10:00 AM–2:00 PM and 5:30–10:00 PM. Sunday closed."
+  ],
+  [
+   "Who is the doctor?",
+   "Dr. Md. Tarique Farooqui, BDS."
+  ],
+  [
+   "Which treatments do you offer?",
+   "As a multi-speciality clinic, implant centre and cosmetic smile designing studio, services include dental implants, root canal treatment and ceramic veneers, among others. Call 099756 44454 for your case."
+  ],
+  [
+   "Do you treat small children?",
+   "Yes — parents praise the patience shown even with a 3-year-old patient."
+  ],
+  [
+   "What does treatment cost?",
+   "It depends on the treatment plan. Options are explained before starting; exact charges are confirmed after examination — confirm on call."
+  ]
+ ]
+}
